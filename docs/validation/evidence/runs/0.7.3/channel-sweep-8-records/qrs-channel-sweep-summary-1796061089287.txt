@@ -1,0 +1,15 @@
+NeuroCardia 0.7.3 QRS channel sweep
+Generated: 2026-11-30T17:51:29.287Z
+Records evaluated: 8
+Channel evaluations: 16
+Detector: PanTompkins-5to15Hz-150ms-v1; unchanged
+Reference: original WFDB .atr annotations; chronological one-to-one matching; 150 ms tolerance
+Primary-only excludes refinements originating from search-back selections.
+All-detections includes primary and search-back detections.
+Lead labels are grouped by exact header description; pooled rows sum counts before computing rates.
+No channel is automatically selected and no detector parameter is changed.
+This is a diagnostic comparison, not clinical validation.
+MLII records=7 primary(TP=12270,FP=5,FN=901,F1=96.4395%) all(TP=12496,FP=336,FN=675,F1=96.1120%) searchBack=557
+V1 records=6 primary(TP=9896,FP=228,FN=1757,F1=90.8849%) all(TP=9932,FP=293,FN=1721,F1=90.7944%) searchBack=101
+V2 records=1 primary(TP=2187,FP=0,FN=0,F1=100.0000%) all(TP=2187,FP=0,FN=0,F1=100.0000%) searchBack=0
+V5 records=2 primary(TP=3699,FP=3,FN=6,F1=99.8785%) all(TP=3700,FP=3,FN=5,F1=99.8920%) searchBack=1

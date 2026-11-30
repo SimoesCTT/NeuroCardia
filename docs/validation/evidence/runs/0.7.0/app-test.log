@@ -1,0 +1,56 @@
+> Task :dsp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :io:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :engine:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :batch:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :io:processResources NO-SOURCE
+> Task :dsp:processResources NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :batch:processResources NO-SOURCE
+> Task :engine:compileKotlin UP-TO-DATE
+> Task :engine:compileJava NO-SOURCE
+> Task :engine:processResources NO-SOURCE
+> Task :engine:classes UP-TO-DATE
+> Task :engine:jar UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :io:compileKotlin UP-TO-DATE
+> Task :io:compileJava NO-SOURCE
+> Task :io:classes UP-TO-DATE
+> Task :io:jar UP-TO-DATE
+> Task :dsp:compileKotlin UP-TO-DATE
+> Task :dsp:compileJava NO-SOURCE
+> Task :dsp:classes UP-TO-DATE
+> Task :dsp:jar UP-TO-DATE
+> Task :batch:compileKotlin FROM-CACHE
+> Task :batch:compileJava NO-SOURCE
+> Task :batch:classes UP-TO-DATE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :batch:jar
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources FROM-CACHE
+> Task :app:mergeDebugResources FROM-CACHE
+> Task :app:packageDebugResources FROM-CACHE
+> Task :app:parseDebugLocalResources FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+
+BUILD SUCCESSFUL in 22s
+32 actionable tasks: 17 executed, 9 from cache, 6 up-to-date

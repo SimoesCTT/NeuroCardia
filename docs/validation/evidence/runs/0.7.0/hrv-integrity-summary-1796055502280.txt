@@ -1,0 +1,17 @@
+NeuroCardia beat-level HRV and QRS reference-matching experiment
+Generated: 2026-11-30T16:18:22.280Z
+HRV algorithm: Normal-beats-only-TaskForce1996-v1
+QRS detector: PanTompkins-5to15Hz-150ms-v1
+QRS matching tolerance: 150.00000000 ms (one-to-one, all supported source beat annotations)
+Records discovered: 48
+Records evaluated: 48
+Records without NORMAL source annotations: 8
+Original HRV metric rows: 1296
+QRS totals: reference=105622, detected=111443, TP=51606, FP=59837, FN=54016
+Micro sensitivity: 0.48859139
+Micro positive predictive value: 0.46307081
+Micro F1: 0.47548891
+Paired NN HRV rows: 360
+Original detector HRV comparison treats every detected QRS as NORMAL and is not a beat classifier.
+Paired NN comparison uses source beat classes as validation-only oracle labels; only adjacent NORMAL reference beats that were both matched are included. It is not an app-side classification result.
+BeatType.ECTOPIC in the current reader is a broad non-NORMAL bucket, including paced and other non-normal WFDB beat symbols; it must not be interpreted as a clinically specific ectopic class.

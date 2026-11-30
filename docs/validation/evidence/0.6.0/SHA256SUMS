@@ -1,0 +1,9 @@
+NeuroCardia 0.6.0 MIT-BIH HRV baseline evidence
+Original user-supplied exports preserved byte for byte.
+The two CSV files are identical; their summaries retain distinct run timestamps.
+CSV SHA-256: 72b93d18a3f57bf9a04e632f69504a9f8aa57259b76f82d9343a837ecc875699
+
+72b93d18a3f57bf9a04e632f69504a9f8aa57259b76f82d9343a837ecc875699  hrv-integrity-1796052636002.csv
+8e243c10d7f188bf43704e118452fbac8a4fc9aa7c75f89be39a3ab1d4699e68  hrv-integrity-summary-1796052636002.txt
+72b93d18a3f57bf9a04e632f69504a9f8aa57259b76f82d9343a837ecc875699  hrv-integrity-1796054651216.csv
+1f3f725c4bc82ac7f7dfd340e95934010360780406b08fe2cd208d8589e93b28  hrv-integrity-summary-1796054651216.txt

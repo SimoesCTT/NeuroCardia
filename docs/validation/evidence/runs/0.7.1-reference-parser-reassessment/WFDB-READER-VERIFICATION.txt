@@ -1,0 +1,15 @@
+NeuroCardia 0.7.2 reader smoke verification
+Input: user-supplied MIT-BIH .hea/.dat/.atr records 101,102,121,122,228,231,113,123.
+Method: direct kotlinc compilation of WfdbAnnotations.kt, WfdbHeader.kt, WfdbSignalReader.kt plus a Kotlin verification harness.
+Result: all eight records parsed; every annotation sample index was within [0, 650000); both channel sample sums matched the signed 16-bit checksums in the corresponding .hea files.
+
+101 annotations=1869 range=83..649751 checksums=[29832, 19589] VERIFIED
+102 annotations=2187 range=136..649852 checksums=[36962, 13743] VERIFIED
+121 annotations=1863 range=163..649878 checksums=[6097, 6929] VERIFIED
+122 annotations=2478 range=93..649905 checksums=[50671, 19763] VERIFIED
+228 annotations=2077 range=160..649761 checksums=[43150, 36845] VERIFIED
+231 annotations=1571 range=180..649862 checksums=[31762, 53358] VERIFIED
+113 annotations=1795 range=170..649994 checksums=[33184, 24178] VERIFIED
+123 annotations=1518 range=70..649689 checksums=[22856, 34893] VERIFIED
+
+Gradle limitation: ./gradlew --offline :io:test could not start because Gradle 8.9 was not cached; wrapper attempted download and failed with UnknownHostException: services.gradle.org. Full Gradle/JUnit suite is not claimed as passed.

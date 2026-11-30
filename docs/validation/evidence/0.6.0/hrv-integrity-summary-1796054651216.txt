@@ -1,0 +1,10 @@
+NeuroCardia beat-level HRV integrity experiment
+Generated: 2026-11-30T16:04:11.216Z
+HRV algorithm: Normal-beats-only-TaskForce1996-v1
+QRS detector: PanTompkins-5to15Hz-150ms-v1
+Records discovered: 48
+Records evaluated: 48
+Metric rows: 1296
+Scenarios: detector output; detector output with one deterministic missed beat; detector output with one deterministic extra beat.
+Reference HRV uses only source annotations classified NORMAL; intervals touching ECTOPIC or ARTIFACT beats are excluded.
+Detector-derived HRV treats all detected QRS events as NORMAL. This is not ectopic classification and may overstate usable NN intervals. Interpret comparisons as an integrity diagnostic, not a clinical validity claim.

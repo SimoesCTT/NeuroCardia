@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neurocardia:schemas:analysis-manifest-v1",
+  "title": "NeuroCardia Analysis Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "app_version",
+    "input_format",
+    "sample_rate_hz",
+    "sample_count",
+    "duration_seconds",
+    "signal_units",
+    "source_annotation_counts",
+    "source_reference_annotations",
+    "detected_peak_samples",
+    "detected_beat_count",
+    "detector_status",
+    "algorithm_versions",
+    "quality_metrics",
+    "analysis_metrics"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "app_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_format": {
+      "type": "string",
+      "enum": [
+        "CSV",
+        "WFDB",
+        "unknown"
+      ]
+    },
+    "sample_rate_hz": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "sample_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "duration_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "signal_units": {
+      "type": "string"
+    },
+    "source_annotation_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "source_reference_annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sample_index",
+          "type",
+          "manual"
+        ],
+        "properties": {
+          "sample_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "NORMAL",
+              "ECTOPIC",
+              "ARTIFACT"
+            ]
+          },
+          "manual": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "detected_peak_samples": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "detected_beat_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "detector_status": {
+      "type": "string",
+      "enum": [
+        "executed",
+        "skipped_insufficient_duration",
+        "unknown"
+      ]
+    },
+    "algorithm_versions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "quality_metrics": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    "analysis_metrics": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    }
+  }
+}

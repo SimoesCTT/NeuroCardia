@@ -1,0 +1,13 @@
+NeuroCardia Pan-Tompkins diagnostic trace
+Generated: 2026-11-30T16:50:56.167Z
+Detector: PanTompkins-5to15Hz-150ms-v1 (unchanged; diagnostic instrumentation only)
+Requested records: 102,101,121,122,231,228,113,123
+Evaluated records: 8/8
+Filter: cascaded second-order low-pass 15 Hz then high-pass 5 Hz biquads; Q=0.7071
+Reference matching: chronological one-to-one, 150 ms tolerance
+Candidate disposition records every local maximum in the moving-window integrated signal.
+Search-back rows are emitted only for primary-detection gaps exceeding the detector's current RR-miss threshold.
+Search-back selection is the current implementation's maximum integrated value in [search_start, search_end); no new threshold is applied and SPKI/NPKI are not updated by recovery.
+Refinement rows report the integrated peak, half-window-shifted estimate, +/-50 ms search bounds, and selected absolute-bandpass maximum.
+Reference linkage preserves original WFDB annotation symbol/code alongside the reader's broad BeatType mapping.
+All output is diagnostic evidence, not a detector correction or clinical-performance claim.

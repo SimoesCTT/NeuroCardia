@@ -1,0 +1,29 @@
+> Task :engine:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :dsp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :dsp:processResources NO-SOURCE
+> Task :io:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :io:processResources NO-SOURCE
+> Task :validation:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :validation:processResources NO-SOURCE
+> Task :engine:compileKotlin UP-TO-DATE
+> Task :engine:compileJava NO-SOURCE
+> Task :engine:processResources NO-SOURCE
+> Task :engine:classes UP-TO-DATE
+> Task :engine:jar UP-TO-DATE
+> Task :io:compileKotlin UP-TO-DATE
+> Task :io:compileJava NO-SOURCE
+> Task :io:classes UP-TO-DATE
+> Task :io:jar UP-TO-DATE
+> Task :dsp:compileKotlin UP-TO-DATE
+> Task :dsp:compileJava NO-SOURCE
+> Task :dsp:classes UP-TO-DATE
+> Task :dsp:jar UP-TO-DATE
+> Task :validation:compileKotlin UP-TO-DATE
+> Task :validation:compileJava NO-SOURCE
+> Task :validation:classes UP-TO-DATE
+> Task :validation:run
+Evaluated 48/48 records; wrote 1296 original HRV rows and 48 QRS rows
+Reports: /home/americosimoes/Desktop/NeuroCardia-0.7.0/NeuroCardia/validation/reports/hrv-integrity-1796055502280.csv, /home/americosimoes/Desktop/NeuroCardia-0.7.0/NeuroCardia/validation/reports/qrs-match-1796055502280.csv, /home/americosimoes/Desktop/NeuroCardia-0.7.0/NeuroCardia/validation/reports/hrv-integrity-paired-nn-1796055502280.csv, /home/americosimoes/Desktop/NeuroCardia-0.7.0/NeuroCardia/validation/reports/hrv-integrity-summary-1796055502280.txt
+
+BUILD SUCCESSFUL in 1m 31s
+8 actionable tasks: 1 executed, 7 up-to-date
