@@ -243,3 +243,25 @@ To compare all WFDB signal channels independently without changing the detector:
 ```
 
 The report separates primary detections from search-back additions and writes per-record and pooled-per-lead metrics under `validation/reports/`. It does not automatically choose a lead or alter detector parameters. See `docs/RELEASE-NOTES-0.7.3.md`.
+
+## Install
+
+### Download an APK
+
+Download the APK attached to a release on the
+[Releases page](https://github.com/SimoesCTT/NeuroCardia/releases), transfer it to
+your Android device if needed, and open it to install (you may need to allow
+installing from your browser/file manager). Release-workflow APKs are unsigned unless the maintainer configures signing locally; a signed release build requires the maintainer's signing key.
+
+### Build from source
+
+Requirements: Android Studio, or JDK 17 plus the Android SDK.
+
+```bash
+git clone https://github.com/SimoesCTT/NeuroCardia.git
+cd NeuroCardia
+./gradlew assembleDebug
+```
+
+The debug APK is written under `app/build/outputs/apk/debug/`. You can also
+open the project in Android Studio and run/build it from there.
