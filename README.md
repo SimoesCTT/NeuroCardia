@@ -1,5 +1,11 @@
 # NeuroCardia
 
+
+<!-- payhip-funnel -->
+> **▶ Get NeuroCardia ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/xnpFW?utm_source=github&utm_medium=readme&utm_campaign=NeuroCardia) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 ## 0.7.1 — QRS diagnostic instrumentation
 
 The 0.7.1 investigation build adds an opt-in `qrs-diagnostic` validation mode
